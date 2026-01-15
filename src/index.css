@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900 min-h-screen font-sans antialiased selection:bg-teal-100 selection:text-teal-900;
+  }
+}
+
+/* Minimal Utilities */
+@layer components {
+
+  /* Panels are now clean white blocks with subtle borders */
+  .glass-panel {
+    @apply bg-white border border-slate-200 shadow-sm rounded-xl;
+  }
+
+  /* Cards are simple white containers */
+  .glass-card {
+    @apply bg-slate-50 border border-slate-200 hover:border-teal-400 hover:shadow-md transition-all duration-200 rounded-xl;
+  }
+
+  /* Primary Action Button */
+  .btn-primary {
+    @apply px-6 py-2.5 bg-teal-600 text-white rounded-lg font-medium hover:bg-teal-700 active:scale-95 transition-all duration-200 outline-none focus:ring-2 focus:ring-teal-500/50 shadow-sm hover:shadow-teal-500/20;
+  }
+
+  /* Secondary Button */
+  .btn-secondary {
+    @apply px-6 py-2.5 bg-white text-slate-700 hover:bg-slate-50 rounded-lg font-medium border border-slate-200 hover:border-slate-300 transition-all active:scale-95;
+  }
+
+  /* Clean Inputs */
+  .input-field {
+    @apply w-full bg-white border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-teal-500 focus:ring-1 focus:ring-teal-500 transition-all placeholder:text-slate-400 text-slate-900;
+  }
+}
